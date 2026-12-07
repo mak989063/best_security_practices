@@ -3,6 +3,12 @@ import subprocess
 
 app = Flask(__name__)
 
+# ADD THIS ROOT ROUTE
+@app.route('/')
+def home():
+    return "Flask application is running", 200
+
+# Existing ping endpoint
 @app.route('/ping', methods=['GET'])
 def ping():
     cmd = request.args.get('cmd')
