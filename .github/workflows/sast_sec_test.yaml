@@ -18,6 +18,7 @@ jobs:
     permissions:
       contents: read
       security-events: write
+      issues: write
 
     steps:
       # 1. Checkout source code
